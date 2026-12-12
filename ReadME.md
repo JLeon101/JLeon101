@@ -12,8 +12,9 @@
 
   I am actively seeking opportunities to grow as a data engineer and would welcome introductions to professionals in the field or advice on navigating this career shift. I'm eager to bring my unique blend of experiences to contribute to data-driven success stories.
 
-<h2>📊 Data Projects:</h2>
+<h2>📊 Technological Projects:</h2>
 
+<b> [Griot - Artificial Neural Network](https://github.com/JLeon101/Griot-Personal-Vault) </b>
 <b> [TFL Public Journeys Analysis](https://github.com/JLeon101/TFL-Journeys-Analysis) </b>
 
   
