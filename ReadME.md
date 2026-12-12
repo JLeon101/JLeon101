@@ -15,6 +15,7 @@
 <h2>📊 Technological Projects:</h2>
 
 <b> [Griot - Artificial Neural Network](https://github.com/JLeon101/Griot-Personal-Vault) </b>
+
 <b> [TFL Public Journeys Analysis](https://github.com/JLeon101/TFL-Journeys-Analysis) </b>
 
   
